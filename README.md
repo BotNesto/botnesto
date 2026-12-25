@@ -105,4 +105,5 @@ npx skills add BotNesto/botnesto
 | `llms-full.txt` | Consolidated product and capability reference for LLMs |
 | `openapi.json` | Public OpenAPI 3.1 specification |
 | `server.json` | Official MCP Registry manifest for `com.botnesto/botnesto` |
-| `SKILL.md` | Agent skill definition for `skills.sh` |
+| `SKILL.md` | Expanded BotNesto agent skill (`npx skills add BotNesto/botnesto`) |
+| `skills/pre-launch-auditor/` | Full 20-area Pre-Launch Auditor skill & references |
