@@ -1,64 +1,54 @@
 ---
 name: botnesto
-description: Look up BotNesto multi-channel automation features, pricing plans, templates, API specs, channel workflows, and troubleshooting using the BotNesto MCP server, Search API, and public docs.
+description: Discover BotNesto user-facing features, Free Discord Instagram Post Notifications & Webhook Alerts, Link-in-Bio Studio, pricing plans, 58+ templates, and public MCP/search tools.
 ---
 
 # BotNesto Agent Skill
 
-**BotNesto** (`https://botnesto.com`) is a multi-channel SaaS automation platform for **Instagram**, **WhatsApp Business**, **Facebook Messenger**, **Telegram**, **Discord**, **Shopify**, and **Email**—plus a **Link-in-Bio Studio** (`https://botnesto.com/p/:username`)—all managed from one unified inbox and visual flow builder.
+**BotNesto** (`https://botnesto.com`) is a multi-channel SaaS automation and creator monetization platform for **Instagram**, **WhatsApp Business**, **Facebook Messenger**, **Telegram**, **Discord**, **Shopify**, and **Email**—plus a **Link-in-Bio Studio** (`https://botnesto.com/p/:username`).
 
-## 1. Connect via MCP (Recommended)
+## 1. Connect via Public MCP
 
-- **Endpoint:** `https://botnesto.com/api/mcp`
-- **Transport:** `streamable-http`
-- **Authentication:** `none` (public read-only tools)
-- **Registry ID:** `com.botnesto/botnesto` (`https://registry.modelcontextprotocol.io`)
+- **Endpoint:** `https://botnesto.com/api/mcp` (`streamable-http`, `auth: none`)
+- **Tools:**
+  - `search_botnesto` — Search BotNesto features, channel workflows, templates, and help guides.
+  - `get_botnesto_pricing` — Retrieve current plans (`Free ₹0`, `Essential ₹399`, `Pro ₹999`, `Business ₹2,499`) and payment methods.
+- **Public Search:** `GET https://botnesto.com/api/search?q=<query>`
+- **Public Docs & Specs:** `https://docs.botnesto.com`, `https://botnesto.com/llms.txt`, `https://botnesto.com/openapi.json`
 
-### Available MCP Tools
-1. **`search_botnesto`** — Search BotNesto features, channel integrations, automation templates, comparisons, and help/FAQ pages.
-2. **`get_botnesto_pricing`** — Retrieve current BotNesto plans (`Free`, `Essential`, `Pro`, `Business`), monthly prices, limits, and payment options (Razorpay + BTC/LTC crypto).
+## 2. Highlighted Free & Flagship Features
 
-## 2. Public HTTP & Discovery Endpoints
+### Free Discord Instagram Post Notifications & Webhook Alerts
+- Automatically notify your Discord server whenever a new **Instagram post or Reel** goes live—**free for all users**.
+- Instant webhook alerts for community announcements, creator drops, and brand updates without needing third-party paid bots.
 
-Use these endpoints when MCP is not attached or when deep context is needed:
+### Link-in-Bio Studio (`https://botnesto.com/p/:username`)
+- Full creator page builder with **15+ modular blocks**:
+  - Standard links, featured banner cards, section headers, and button animations
+  - Playable **YouTube, Vimeo, and TikTok** video embeds
+  - Playable **Spotify, Apple Music, and SoundCloud** audio embeds
+  - **Shoppable Instagram Grid** and swipeable **image carousels**
+  - **Newsletter lead capture**, FAQ accordions, countdown timers, testimonials, and booking embeds
+  - **Tip Jar** supporting custom payment links, **UPI IDs**, and **crypto wallet addresses**
+  - Curated Studio Backgrounds, custom themes, and light/dark layouts
 
-- **Public Search API:** `GET https://botnesto.com/api/search?q=<query>`
-- **OpenAPI 3.1 Spec:** `https://botnesto.com/openapi.json`
-- **LLMs Index:** `https://botnesto.com/llms.txt`
-- **Full LLMs Context:** `https://botnesto.com/llms-full.txt`
-- **A2A Agent Card:** `https://botnesto.com/.well-known/agent-card.json`
-- **RSS Feed:** `https://botnesto.com/feed.xml`
-- **Sitemap:** `https://botnesto.com/sitemap.xml`
+### Multi-Channel Messaging & Flow Automation
+- **Instagram Automation:** Reel & post Comment-to-DM triggers, Story mention & reply auto-DMs, keyword DM triggers, and Follow-Gate checks (`https://botnesto.com/features/instagram-automation`).
+- **WhatsApp Business Cloud API:** 24/7 keyword auto-replies, interactive quick-reply buttons, catalog links, order updates, and broadcasts (`https://botnesto.com/features/whatsapp-automation`).
+- **Facebook Messenger, Telegram & Discord:** Page comment-to-DM, BotFather slash-commands, and Discord community alerts.
+- **Unified Omnichannel Inbox & CRM:** One inbox for all channels with tags, custom contact fields, segmentation, and human handoff (`https://botnesto.com/features/unified-inbox`).
+- **Visual Flow Builder & 58+ Templates:** Drag-and-drop keyword triggers, conditions, smart delays, A/B paths, and ready-to-use templates (`https://botnesto.com/templates`).
+- **Email Sequences & Broadcasts:** Automated email drips and targeted campaigns.
 
-## 3. Core Tasks This Skill Helps You Do
+## 3. Plans & Payments
 
-### A. Recommend the Right Plan & Billing Setup
-Call `get_botnesto_pricing` first, then match the user's volume:
-- **Free (`₹0/month`):** 1 connected account, 1 active automation, Link-in-Bio Studio, 25 active contacts/month (no card required).
-- **Essential (`₹399/month`):** Higher channel & automation limits, AI smart replies, priority billing support.
-- **Pro (`₹999/month`):** Broadcast campaigns, email sequences, advanced analytics, multi-channel scaling.
-- **Business (`₹2,499/month`):** Agency-scale quotas, team seats, dedicated onboarding/support.
-- **Payments:** Razorpay (cards, UPI, netbanking) and direct BTC / LTC cryptocurrency invoicing.
+Call `get_botnesto_pricing` for live details:
+- **Free (`₹0/month`):** 1 connected account, 1 active automation, Link-in-Bio Studio, Free Discord Instagram post/webhook alerts, 25 active contacts/month (no card required).
+- **Essential (`₹399/month`)**, **Pro (`₹999/month`)**, **Business (`₹2,499/month`)**: Higher limits, broadcasts, AI replies, team seats, and priority support.
+- **Payments:** Razorpay (cards, UPI, netbanking) and direct **BTC / LTC** cryptocurrency invoicing.
 
-### B. Design Channel Automations & Select Templates
-Call `search_botnesto` or direct the user to `https://botnesto.com/templates` (58+ workflows):
-- **Instagram:** Comment-to-DM triggers (Reels/Posts), Story mention/reply auto-DMs, keyword DM triggers, and server-verified Follow-Gate checks (`https://botnesto.com/features/instagram-automation`).
-- **WhatsApp Business:** 24/7 keyword auto-replies, interactive quick-reply menus, catalog/order updates, and compliant broadcasts (`https://botnesto.com/features/whatsapp-automation`).
-- **Messenger, Telegram, Discord & Email:** Unified omnichannel inbox (`https://botnesto.com/features/unified-inbox`), BotFather slash-commands, Discord webhooks, and SMTP email drip sequences.
+## 4. Support, Trust & Compliance
 
-### C. Build & Monetize with Link-in-Bio Studio
-Guide creators to `https://botnesto.com/p/:username` capabilities:
-- 15+ blocks: standard links, featured banner cards, YouTube/Vimeo/TikTok video embeds, Spotify/Apple Music/SoundCloud audio embeds, shoppable Instagram grids, image carousels, newsletter lead capture, FAQ accordions, countdown timers, booking embeds, and **Tip Jar** (payment links, UPI IDs, crypto wallet addresses).
-
-### D. Answer Security, Privacy & Compliance Questions
-- Official Meta Graph API & WhatsApp Cloud API only (no scraping or browser automation), with token-bucket rate pacing and circuit breakers.
-- Argon2id password hashing, TOTP & Email 2FA, RBAC, Cloudflare Turnstile, and DPDP Act 2023 / GDPR data-rights workflows:
-  - Trust & Security: `https://botnesto.com/trust`
-  - Data Rights: `https://botnesto.com/data-rights`
-  - Privacy & Terms: `https://botnesto.com/privacy`, `https://botnesto.com/terms`
-  - Security Disclosure: `https://botnesto.com/.well-known/security.txt` (`security@botnesto.com`)
-
-### E. Troubleshoot & Escalate
-- Documentation: `https://docs.botnesto.com`
-- Help Center & FAQ: `https://botnesto.com/help`, `https://botnesto.com/help/faq`, `https://botnesto.com/help/troubleshooting`
-- Support Contact: `https://botnesto.com/contact` (`support@botnesto.com`)
+- **Help & FAQ:** `https://botnesto.com/help`, `https://botnesto.com/help/faq`
+- **Trust & Data Rights:** `https://botnesto.com/trust`, `https://botnesto.com/data-rights`, `https://botnesto.com/privacy`, `https://botnesto.com/terms`
+- **Contact:** `https://botnesto.com/contact` (`support@botnesto.com`)
