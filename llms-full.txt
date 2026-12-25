@@ -1,0 +1,60 @@
+# BotNesto — Complete Public Product & Documentation Overview (llms-full.txt)
+
+> BotNesto (https://botnesto.com) is an enterprise-grade multi-channel messaging automation and creator Link-in-Bio platform built for creators, D2C ecommerce brands, small businesses, and agencies.
+
+---
+
+## 1. Platform Summary
+BotNesto unifies customer conversations and automated marketing across **6 messaging channels** plus a **Link-in-Bio Studio** from one control center:
+- **Instagram Automation**: Official Meta Instagram Graph API webhooks for Reel and post Comment-to-DM triggers, Story mention & reply auto-DMs, keyword DM replies, and server-verified Follow-Gate checks.
+- **WhatsApp Business Cloud API**: 24/7 keyword auto-replies, interactive quick-reply button menus, catalog/product link delivery, order updates, and compliant broadcast sequences.
+- **Facebook Messenger**: Page comment-to-DM triggers, interactive quizzes, and persistent inbox handoff.
+- **Telegram**: BotFather bot routing, slash-command automation, and channel/community onboarding.
+- **Discord**: Webhook notifications and community engagement workflows.
+- **Email Sequences**: Native SMTP transactional and marketing email drips triggered from chat events.
+- **Link-in-Bio Studio (`https://botnesto.com/p/:username`)**: 15+ modular blocks (standard links, featured banner cards, YouTube/Vimeo/TikTok video embeds, Spotify/Apple Music/SoundCloud audio embeds, shoppable Instagram grids, swipeable image carousels, product cards, newsletter lead capture, FAQ accordions, countdown timers, testimonials, booking embeds, and Tip Jar supporting payment links, UPI IDs, and crypto wallet addresses).
+
+---
+
+## 2. Plans & Pricing (INR, Flat Monthly Tiers — No Subscriber Tax)
+- **Free Plan (`₹0/month`)**: 1 connected account, 1 active automation, Link-in-Bio Studio, 25 active contacts/month. No credit card required.
+- **Essential Plan (`₹399/month`)**: Higher channel and automation limits, AI smart replies, and priority support.
+- **Pro Plan (`₹999/month`)**: Broadcast campaigns, email sequences, advanced analytics, and multi-channel scaling.
+- **Business Plan (`₹2,499/month`)**: Agency-scale quotas, team seats, and dedicated support.
+- **Payment Methods**: Razorpay (cards, UPI, netbanking) and direct BTC / LTC cryptocurrency invoicing.
+
+---
+
+## 3. Architecture, Safety & Security
+- **Official Meta API Compliance**: Built strictly on Meta's official Instagram Graph API and WhatsApp Cloud API — zero browser automation or scraping.
+- **Rate-Limit & Account Protection**: Token-bucket pacing, randomized send jitter, and automated error circuit breakers.
+- **Authentication & Privacy**: Argon2id password hashing, TOTP & Email 2FA, RBAC, Cloudflare Turnstile protection, and DPDP Act 2023 data-rights workflows (`/data-rights`, `/privacy`, `/terms`, `/trust`).
+
+---
+
+## 4. Public AI & Developer Discovery Endpoints
+- `https://botnesto.com/llms.txt` — Concise AI navigation index
+- `https://botnesto.com/llms-full.txt` — Full product & capability summary
+- `https://botnesto.com/openapi.json` — Public OpenAPI 3.1 specification
+- `https://botnesto.com/api/mcp` — Public read-only Streamable HTTP MCP server (`search_botnesto`, `get_botnesto_pricing`)
+- `https://botnesto.com/api/search?q=<query>` — Public documentation & feature search endpoint
+- `https://botnesto.com/.well-known/agent-card.json` — A2A Agent Card
+- `https://botnesto.com/sitemap.xml` — XML sitemap (114 URLs)
+- `https://botnesto.com/feed.xml` — RSS feed of guides and updates
+- `https://botnesto.com/.well-known/security.txt` — Security contact (`security@botnesto.com`)
+
+---
+
+## 5. Key Pages
+- Home: https://botnesto.com/
+- Features: https://botnesto.com/features
+- Pricing: https://botnesto.com/pricing
+- Templates (58 workflows): https://botnesto.com/templates
+- Instagram Automation: https://botnesto.com/features/instagram-automation
+- WhatsApp Automation: https://botnesto.com/features/whatsapp-automation
+- Unified Inbox: https://botnesto.com/features/unified-inbox
+- Compare Alternatives: https://botnesto.com/compare/chat-automation-alternatives
+- ManyChat Alternative: https://botnesto.com/compare/manychat-alternative
+- Wati Alternative: https://botnesto.com/compare/wati-alternative
+- Help & FAQ: https://botnesto.com/help/faq
+- Contact & Support: https://botnesto.com/contact (`support@botnesto.com`)

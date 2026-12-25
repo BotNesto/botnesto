@@ -1,0 +1,34 @@
+# BotNesto — Multi-Channel Conversational Automation & Link-in-Bio Platform
+
+> Enterprise-grade messaging automation across Instagram DMs, WhatsApp Business, Facebook Messenger, Telegram, Discord, Email sequences, and creator Link-in-Bio pages from one unified control center.
+
+## Overview
+BotNesto (https://botnesto.com) is an omnichannel customer conversation, marketing automation, and creator monetization platform built for creators, brands, agencies, and businesses. It enables automated comment-to-DM triggers, follow gates, AI-powered smart replies, automated drip campaigns, and rich Link-in-Bio pages via official Meta Graph API integrations.
+
+## Core Capabilities
+- **Instagram Automation**: Automatic comment-to-DM responses, Story mention replies, Instagram Reel triggers, follow-gate verification, and broadcast messaging via official Meta Graph API.
+- **WhatsApp Business Cloud API**: Automated 24/7 auto-replies, interactive button menus, marketing broadcasts, and two-way CRM messaging.
+- **Link-in-Bio Studio**: Customizable public creator pages (`botnesto.com/p/:username`) with rich blocks (links, featured cards, video/music embeds, shoppable Instagram grids, image carousels, newsletter lead capture, FAQ accordions, countdown timers, booking embeds, and Tip Jar with UPI & crypto wallet support).
+- **Telegram & Discord**: Cross-channel community onboarding, automated announcements, and subscriber engagement.
+- **Email Sequences**: Native transactional and marketing email drips tied to chat triggers.
+- **Visual Flow Builder**: Drag-and-drop node-based automation builder with keyword filters, condition branching, and delay timers.
+- **Flexible Billing**: Supports Razorpay (INR/cards/UPI) and direct BTC / LTC cryptocurrency invoicing.
+
+## Differentiators vs. Legacy Chat Platforms
+- **Predictable Pricing**: Flat, transparent tiers (`Free`, `Essential`, `Pro`, `Business`) without punishing subscriber-count taxes.
+- **True Multi-Channel in One Control Center**: Integrates WhatsApp Business, Telegram, Discord, Email, and Link-in-Bio natively alongside Instagram and Facebook Messenger.
+- **Data Privacy & Security**: Argon2id password hashing, TOTP/Email 2FA, RBAC, DPDP Act 2023 data-rights compliance, and Cloudflare Turnstile protection.
+
+## Canonical Resources
+- Home: https://botnesto.com/
+- Features: https://botnesto.com/features
+- Pricing: https://botnesto.com/pricing
+- Templates: https://botnesto.com/templates
+- Instagram Automation: https://botnesto.com/features/instagram-automation
+- WhatsApp Automation: https://botnesto.com/features/whatsapp-automation
+- Unified Inbox: https://botnesto.com/features/unified-inbox
+- E-commerce Solutions: https://botnesto.com/solutions/ecommerce
+- Agency Solutions: https://botnesto.com/solutions/agencies
+- FAQ: https://botnesto.com/faq
+- Trust & Security: https://botnesto.com/trust
+- Support & Contact: https://botnesto.com/contact

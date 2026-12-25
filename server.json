@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.botnesto/botnesto",
+  "description": "Search BotNesto multi-channel automation features, docs, templates, and live pricing plans.",
+  "version": "1.0.0",
+  "websiteUrl": "https://botnesto.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://botnesto.com/api/mcp"
+    }
+  ]
+}

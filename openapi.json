@@ -1,0 +1,123 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "BotNesto Public Discovery API",
+    "version": "1.0.0",
+    "description": "Public read-only discovery endpoints for BotNesto documentation search, MCP tool discovery, and public Link-in-Bio profiles.",
+    "contact": {
+      "name": "BotNesto Support",
+      "url": "https://botnesto.com/contact",
+      "email": "support@botnesto.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://botnesto.com",
+      "description": "BotNesto Production"
+    }
+  ],
+  "paths": {
+    "/api/search": {
+      "get": {
+        "operationId": "searchPublicSite",
+        "summary": "Search BotNesto public features, pricing, and documentation",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Search keyword (e.g. instagram, whatsapp, pricing)",
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching public BotNesto pages",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "query": { "type": "string" },
+                    "count": { "type": "integer" },
+                    "results": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "url": { "type": "string", "format": "uri" },
+                          "title": { "type": "string" },
+                          "description": { "type": "string" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/mcp": {
+      "get": {
+        "operationId": "getMcpServerInfo",
+        "summary": "Inspect BotNesto public read-only MCP server metadata",
+        "responses": {
+          "200": {
+            "description": "MCP server metadata and available read-only tools",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      },
+      "post": {
+        "operationId": "invokeMcpRpc",
+        "summary": "Invoke read-only MCP JSON-RPC 2.0 methods (initialize, tools/list, tools/call)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["jsonrpc", "method"],
+                "properties": {
+                  "jsonrpc": { "type": "string", "enum": ["2.0"] },
+                  "id": { "type": ["string", "integer", "null"] },
+                  "method": { "type": "string" },
+                  "params": { "type": "object" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 response",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/api/bio/p/{username}": {
+      "get": {
+        "operationId": "getPublicBioProfile",
+        "summary": "Fetch a published public Link-in-Bio profile by handle",
+        "parameters": [
+          {
+            "name": "username",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Public Link-in-Bio profile JSON",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          },
+          "404": { "description": "Profile not found" }
+        }
+      }
+    }
+  }
+}
