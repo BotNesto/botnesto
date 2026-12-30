@@ -1,34 +1,44 @@
-# BotNesto — Multi-Channel Conversational Automation & Link-in-Bio Platform
+# BotNesto — Multi-Channel Messaging Automation & Link-in-Bio Platform
 
-> Enterprise-grade messaging automation across Instagram DMs, WhatsApp Business, Facebook Messenger, Telegram, Discord, Email sequences, and creator Link-in-Bio pages from one unified control center.
+> BotNesto (https://botnesto.com) is an independent SaaS platform (Sole Proprietorship, Udyam-registered MSME, Surat, Gujarat, India) for automating Instagram DMs, WhatsApp Business Cloud API (Essential+), Facebook Messenger, Telegram, Email sequences, free Discord Instagram post webhook alerts, and Public Bio (Link-in-Bio) pages.
 
-## Overview
-BotNesto (https://botnesto.com) is an omnichannel customer conversation, marketing automation, and creator monetization platform built for creators, brands, agencies, and businesses. It enables automated comment-to-DM triggers, follow gates, AI-powered smart replies, automated drip campaigns, and rich Link-in-Bio pages via official Meta Graph API integrations.
+## Authoritative Product & Plan Summary
+- **Free (₹0 / $0):** 1 connected account (Instagram, Messenger, Telegram, Email, or Discord alerts; WhatsApp excluded), 1 automation, 25 active contacts/month, fair-use message handling, free Discord Instagram post webhook alerts, and Public Bio (`/bio`, `/p/:username`).
+- **Essential (₹399/mo or $12/mo; ₹3,830/yr or $115.20/yr):** 5 connected accounts (includes WhatsApp Cloud API), 3 automations, 500 active contacts/month, 500 AI replies/month.
+- **Pro (₹999/mo or $29/mo; ₹9,590/yr or $278.40/yr):** 10 connected accounts, 15 automations, 2,500 active contacts/month, 5,000 AI replies/month, 3,000 broadcasts/month.
+- **Business (₹2,499/mo or $79/mo; ₹23,990/yr or $758.40/yr):** 20 connected accounts, 30 automations, 7,500 active contacts/month, 15,000 AI replies/month, 8,000 broadcasts/month, 10 team seats.
+- **Enterprise (Custom):** Custom quotas and recurring contract billing.
+- **Note on Active Contacts & Fair Use:** Plans are metered by monthly active contacts rather than fixed monthly message caps (subject to fair-use and platform API rate limits).
 
 ## Core Capabilities
-- **Instagram Automation**: Automatic comment-to-DM responses, Story mention replies, Instagram Reel triggers, follow-gate verification, and broadcast messaging via official Meta Graph API.
-- **WhatsApp Business Cloud API**: Automated 24/7 auto-replies, interactive button menus, marketing broadcasts, and two-way CRM messaging.
-- **Link-in-Bio Studio**: Customizable public creator pages (`botnesto.com/p/:username`) with rich blocks (links, featured cards, video/music embeds, shoppable Instagram grids, image carousels, newsletter lead capture, FAQ accordions, countdown timers, booking embeds, and Tip Jar with UPI & crypto wallet support).
-- **Telegram & Discord**: Cross-channel community onboarding, automated announcements, and subscriber engagement.
-- **Email Sequences**: Native transactional and marketing email drips tied to chat triggers.
-- **Visual Flow Builder**: Drag-and-drop node-based automation builder with keyword filters, condition branching, and delay timers.
-- **Flexible Billing**: Supports Razorpay (INR/cards/UPI) and direct BTC / LTC cryptocurrency invoicing.
+- **Instagram Automation:** Official Meta Graph API Comment-to-DM triggers, Story mention replies, Reel triggers, follow-gate prompts, Lead Capture CRM, and Unified Inbox.
+- **WhatsApp Business Cloud API (Essential+):** Automated auto-replies, interactive buttons, template broadcasts, and two-way inbox messaging.
+- **Discord Webhook Alerts (Free for All Plans):** Real-time outbound notifications when a connected Instagram account publishes a new post or Reel.
+- **Public Bio — Link-in-Bio (`/bio`, `/p/:username`):** Customizable creator profile pages with 15+ modular blocks (social/product links, media embeds, shoppable Instagram grid, newsletter signup, FAQ accordions, Tip Jar with UPI/crypto options).
+- **Telegram & Email Sequences:** Bot command automation and SMTP/IMAP email sequences.
+- **Flexible Checkout:** Razorpay (cards, UPI, netbanking) and Bitcoin (BTC) / Litecoin (LTC).
 
-## Differentiators vs. Legacy Chat Platforms
-- **Predictable Pricing**: Flat, transparent tiers (`Free`, `Essential`, `Pro`, `Business`) without punishing subscriber-count taxes.
-- **True Multi-Channel in One Control Center**: Integrates WhatsApp Business, Telegram, Discord, Email, and Link-in-Bio natively alongside Instagram and Facebook Messenger.
-- **Data Privacy & Security**: Argon2id password hashing, TOTP/Email 2FA, RBAC, DPDP Act 2023 data-rights compliance, and Cloudflare Turnstile protection.
+## AI Agent & Developer Discovery
+- **MCP Server (`com.botnesto/botnesto`):** https://botnesto.com/api/mcp (`search_botnesto`, `get_pricing`)
+- **A2A Agent Card:** https://botnesto.com/.well-known/agent-card.json
+- **Public Search API:** https://botnesto.com/api/search?q=<query>
+- **OpenAPI Spec:** https://botnesto.com/openapi.json
 
-## Canonical Resources
+## Official Resources
 - Home: https://botnesto.com/
 - Features: https://botnesto.com/features
+- Discord Webhook Alerts: https://botnesto.com/features/discord-webhook-alerts
+- Public Bio (Link-in-Bio): https://botnesto.com/features/public-bio
 - Pricing: https://botnesto.com/pricing
 - Templates: https://botnesto.com/templates
 - Instagram Automation: https://botnesto.com/features/instagram-automation
 - WhatsApp Automation: https://botnesto.com/features/whatsapp-automation
 - Unified Inbox: https://botnesto.com/features/unified-inbox
-- E-commerce Solutions: https://botnesto.com/solutions/ecommerce
-- Agency Solutions: https://botnesto.com/solutions/agencies
-- FAQ: https://botnesto.com/faq
-- Trust & Security: https://botnesto.com/trust
+- Developer Docs: https://botnesto.com/developer
+- FAQ: https://botnesto.com/help/faq
+- About: https://botnesto.com/about
+- Trust Center: https://botnesto.com/trust
+- Legal Center: https://botnesto.com/legal
+- Government Data Requests: https://botnesto.com/government-data-requests
 - Support & Contact: https://botnesto.com/contact
+- Official Guides & Editorial Blog: https://botnesto.wordpress.com
